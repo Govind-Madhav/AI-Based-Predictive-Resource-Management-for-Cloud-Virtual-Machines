@@ -1,8 +1,9 @@
 ﻿Repository: AI-Based-Predictive-Resource-Management-for-Cloud-Virtual-Machines
 Source folder: E:\My projects\AI-Based Predictive Resource Management for Cloud Virtual Machines
-Date: 2026-11-20 21:08:14
+Date: 2026-11-20 21:26:59
 
 Environment and credential files (restore to this exact repository-relative path):
 
+- .venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem
 
-Each path is relative to this repository root. Do not rename it unless an application's setup instructions require a copy.
+Each path is relative to this repository root.
